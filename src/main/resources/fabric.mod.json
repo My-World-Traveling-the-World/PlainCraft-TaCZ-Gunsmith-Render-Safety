@@ -1,0 +1,20 @@
+{
+  "schemaVersion": 1,
+  "id": "plaincraft_tacz_gunsmith_render_safety",
+  "version": "${version}",
+  "name": "PlainCraft TACZ Gunsmith Render Safety",
+  "description": "Guards TaCZ GunSmithTableScreen against rendering ingredients with an empty item list, which crashed with ArithmeticException / by zero.",
+  "authors": ["Plain Craft"],
+  "environment": "client",
+  "mixins": [
+    "plaincraft-tacz-gunsmith-render-safety.mixins.json"
+  ],
+  "depends": {
+    "fabricloader": ">=0.16.9",
+    "minecraft": "1.21.1",
+    "java": ">=21"
+  },
+  "suggests": {
+    "tacz": "*"
+  }
+}
