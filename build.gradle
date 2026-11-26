@@ -1,5 +1,5 @@
 plugins {
-    id 'fabric-loom' version '1.7-SNAPSHOT'
+    id 'fabric-loom' version '1.16.3'
     id 'java'
 }
 
@@ -18,9 +18,10 @@ repositories {
 
 dependencies {
     minecraft "com.mojang:minecraft:${project.minecraft_version}"
-    mappings "net.fabricmc:yarn:${project.minecraft_version}+build.3"
+    // 使用 Minecraft 官方命名，注入目标继续使用发行件的 intermediary 名称。
+    mappings loom.officialMojangMappings()
     modImplementation "net.fabricmc:fabric-loader:${project.loader_version}"
-    modImplementation "net.fabricmc.fabric-api:fabric-api:${project.fabric_version}"
+    // 本补丁只使用 Loader 提供的 Mixin 和 Minecraft 本体。
 }
 
 java {
