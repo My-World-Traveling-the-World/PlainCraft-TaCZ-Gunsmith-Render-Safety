@@ -10,3 +10,7 @@ logs/
 .idea/
 *.iml
 .vscode/
+*.jar
+!gradle/wrapper/gradle-wrapper.jar
+.DS_Store
+Thumbs.db
